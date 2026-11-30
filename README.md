@@ -20,6 +20,7 @@ Open any `.html` file directly in your browser — no build step, no install.
 | [finance.html](finance.html) | Finances |
 | [food.html](food.html) | Calorie & macro tracker (week strip, meals, food search, saved foods/meals, targets) |
 | [gym.html](gym.html) | Progressive overload gym tracker — Anterior / Posterior program |
+| [okuprof.html](okuprof.html) | Ökupróf B: study app for the Icelandic practical driving test (IS/EN, fully offline, fonts embedded) |
 | [topbar.js](topbar.js) | Shared top bar — auto-injected into pages that `<script src="topbar.js">` |
 
 Each app stores its own state in browser `localStorage`. No accounts, no server.
